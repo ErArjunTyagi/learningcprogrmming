@@ -199,20 +199,20 @@ Some programs may be simple because this repository documents my **learning proc
 
 ## 📈 My Progress
 
-| Stage          | Status      |
-| -------------- | ----------- |
-| C Basics       | 🔄 Learning |
-| Conditionals   | 🔄 Learning |
-| Loops          | 🔄 Learning |
-| Functions      | ⏳ Upcoming  |
-| Arrays         | ⏳ Upcoming  |
-| Strings        | ⏳ Upcoming  |
-| Pointers       | ⏳ Upcoming  |
-| Structures     | ⏳ Upcoming  |
-| Dynamic Memory | ⏳ Upcoming  |
-| File Handling  | ⏳ Upcoming  |
-| Advanced C     | ⏳ Upcoming  |
-| DSA            | ⏳ Upcoming  |
+| Stage          | Status       |
+| -------------- | -----------  |
+| C Basics       | 🔄 done |
+| Conditionals   | 🔄 done |     
+| Loops          | 🔄 done |
+| Functions      | 🔄 done |
+| Arrays         | 🔄 done |
+| Strings        | 🔄 done |
+| Pointers       | 🔄 done |
+| Structures     | pending |
+| Dynamic Memory | pending |
+| File Handling  | 🔄 done |
+| Advanced C     |pending  |
+| DSA            |pending  |
 
 I will update this table as I progress.
 
