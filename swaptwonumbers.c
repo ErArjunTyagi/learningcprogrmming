@@ -1,0 +1,14 @@
+// swap with two variables.
+#include<stdio.h>
+int main()
+{
+    int a,b,temp;
+    printf("enter the values of a and b:");
+    scanf("%d%d",&a,&b);
+    temp=a;
+    a=b;
+    b=temp;
+    printf("swaped numbers are %d and %d",a,b);
+    return 0;
+}
+

@@ -15,4 +15,4 @@ int main()
     percentage=(a+b+c+d+e)/5;
     printf("total percentage=%f",percentage);
     return 0;
-}
+} 
